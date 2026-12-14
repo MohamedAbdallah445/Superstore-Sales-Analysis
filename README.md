@@ -1,5 +1,5 @@
 # 📊 Superstore Sales Analysis Dashboard
-### 🚀 [View Live Interactive Dashboard](https://app.powerbi.com/view?r=eyJrIjoiNTMxYjZmY2EtZGJlYi00NDIzLWI5NGMtOGNjZmVhMGU5ZDBmIiwidCI6IjJiYjZlNWJjLWMxMDktNDdmYi05NDMzLWMxYzZmNGZhMzNmZiIsImMiOjl9)
+### 🚀 [View Live Interactive Dashboard](https://app.powerbi.com/view?r=eyJrIjoiMTEyZDUyN2MtOTY0My00NGRkLWI0MGUtODA5MDI0Y2JiYThlIiwidCI6IjJiYjZlNWJjLWMxMDktNDdmYi05NDMzLWMxYzZmNGZhMzNmZiIsImMiOjl9)
 An interactive, multi-page **Power BI** business intelligence solution designed to analyze sales performance, product profitability, shipping operations, and customer retention for the Superstore retail dataset.
 
 > **Project Context:** Developed as part of the **Digital Egypt Pioneers Initiative (DEPI - رواد مصر الرقمية)** Data Analysis track.
